@@ -1,0 +1,6 @@
+[deps]
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+GLPK = "60bf3e95-4087-53dc-ae20-288a0d20c6a6"
+HiGHS = "87dc4568-4c63-4d18-b0c0-bb2238e4078b"
+Parquet = "626c502c-15b0-58ad-a749-f091afb673ae"
+SDDPlab = "5c1c4b2a-157d-4661-af07-65cbafd6173d"
